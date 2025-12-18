@@ -1,12 +1,12 @@
 # OS Scheduler Simulator
 
-A lightweight **Operating System scheduler simulator** written in **C**. This project simulates core OS concepts including **process context switching** (using `ucontext`), **multiple CPU scheduling algorithms**, and **resource management with mutexes**, including **deadlock avoidance logic**.
+A **Operating System scheduler simulator** written in **C**. This project simulates core OS concepts including **process context switching** (using `ucontext`), **multiple CPU scheduling algorithms**, and **resource management with mutexes**, including **deadlock avoidance logic**.
 
 ---
 
 ## Features
 
-* **Real Context Switching**
+* **Context Switching**
   Uses `ucontext.h` to save and restore task states, closely simulating actual CPU context switches.
 
 * **Resource Management**
